@@ -11,5 +11,6 @@
 ---- 
 我目前 要以 `Calabash` 去实现
 > 参考文献:
-- 1、自动化测试基础篇 http://www.jianshu.com/p/38e762bae011
-- 2、自动化测试进阶篇 http://www.jianshu.com/p/4351660cc8c1?utm_campaign=maleskine&utm_content=note&utm_medium=pc_all_hots&utm_source=recommendation
+- 官方源码 `calabash`  https://github.com/calabash/calabash-ios
+- 1、`自动化测试基础篇` http://www.jianshu.com/p/38e762bae011
+- 2、`自动化测试进阶篇` http://www.jianshu.com/p/4351660cc8c1?utm_campaign=maleskine&utm_content=note&utm_medium=pc_all_hots&utm_source=recommendation
